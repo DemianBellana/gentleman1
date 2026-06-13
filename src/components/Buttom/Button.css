@@ -1,0 +1,16 @@
+.custom-button {
+    width: 200px;
+  height: 50px;
+
+  background-color: grey;
+  
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  
+}
+
+.color-red {
+ color: red;
+}
